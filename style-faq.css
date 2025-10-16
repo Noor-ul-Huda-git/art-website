@@ -1,0 +1,298 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #faf8f5;
+  color: #222;
+}
+
+/* Topbar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #b68c4f;
+  color: #fff;
+  padding: 8px 50px;
+  font-size: 14px;
+}
+
+.topbar .top-left span {
+  margin-right: 20px;
+}
+
+.topbar .top-right i {
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #444;
+}
+
+.menu a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+}
+
+.btn {
+  padding: 8px 18px;
+  background: #b68c4f;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.faq {
+  background: #faf8f5;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.faq h2 {
+  font-size: 25px;
+  margin-bottom: 40px;
+  font-weight: bold;
+  color: black;
+}
+
+.faq-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.faq-left, .faq-right {
+  width: 45%;
+}
+
+.faq-item {
+  background: white;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  text-align:left;
+  cursor: pointer;
+  position: relative;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.faq-item h3 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.faq-item p {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #555;
+  display: none;
+}
+
+.faq-item::after {
+  content: "+";
+  position: absolute;
+  right: 20px;
+  top: 18px;
+  font-size: 18px;
+  color: #888;
+}
+
+.faq-item.active {
+  background: #d4b06a;
+  color: white;
+}
+
+.faq-item.active h3 {
+  color: white;
+}
+
+.faq-item.active p {
+  display: block;
+  color: #fff;
+}
+
+.faq-item.active::after {
+  content: "-";
+  color: white;
+}
+.book-Art {
+  width: 100%;
+  background:  #d4b06a;
+  font-family: Arial, sans-serif;
+}
+
+.book-container {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  min-height: 300px;
+}
+
+/* Left Image */
+.book-image {
+  flex: 1;
+  background: #ddd; 
+}
+.book-image img {
+  object-fit: cover;
+}
+
+/* Right Form */
+.book-form {
+  flex: 1;
+  padding: 60px;
+  background: whitesmoke;
+}
+
+.book-form h2 {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #111;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.form-row select,
+.form-row textarea {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background:white ;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #444;
+}
+
+textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+.btn {
+  background: #c19a6b;
+  border: none;
+  padding: 12px 20px;
+  color: #fff;
+  font-size: 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #a87c5b;
+}
+.footer {
+  background: #111;
+  color: #ddd;
+  padding: 50px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 220px;
+  margin: 15px;
+}
+
+.footer-col h2,
+.footer-col h3 {
+  color:  #b68c4f;;
+  margin-bottom: 15px;
+}
+
+.footer-col p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: gold;
+}
+
+.newsletter {
+  display: flex;
+  margin: 15px 0;
+}
+
+.newsletter input {
+  padding: 10px;
+  border: none;
+  border-radius: 25px 0 0 25px;
+  flex: 1;
+}
+
+.newsletter button {
+  background: gold;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 0 25px 25px 0;
+  cursor: pointer;
+}
+.social-icons a:hover {
+  color: gold;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+.footer-links a {
+  margin-left: 15px;
+  color: #ddd;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: gold;
+}
+
